@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "created_at_utc": "2026-12-28T06:03:35.401594+00:00",
+  "created_at_utc": "2026-12-28T18:56:48.811173+00:00",
   "archive": "cloud_state.tar.gz",
-  "file_count": 1178,
-  "total_bytes": 71298832,
+  "file_count": 1180,
+  "total_bytes": 71542012,
   "files": [
     {
       "relative_path": "history/freakto_history.db",
-      "size_bytes": 3002368,
-      "sha256": "5c1424805d339698009afda1bfd996358fc3446103e22f6563988e930d004420"
+      "size_bytes": 3006464,
+      "sha256": "07f10d53371d0019bed8a52a3dde2ad385bc3274dc574ee55fb7c7336e1d497e"
     },
     {
       "relative_path": "logs/decisions.csv",
-      "size_bytes": 2262762,
-      "sha256": "0b5d8ec9728e92987786464ccf6a1a7961a0bb6b9f544cb163b54123967e5fe9"
+      "size_bytes": 2266462,
+      "sha256": "8d47e0fd62c7b9e15d1419ba7b062648f9bd78bd17962bbdd54aeba724fcc84e"
     },
     {
       "relative_path": "logs/paper_cycle/cycle_history.jsonl",
@@ -47,8 +47,8 @@
     },
     {
       "relative_path": "logs/paper_launch_v2/cycle_history.jsonl",
-      "size_bytes": 34901454,
-      "sha256": "d02721a8264a1f9b14341a8298eef41741e8db799254b90a48bb273bc1c734b7"
+      "size_bytes": 34969957,
+      "sha256": "7d64417f3a9a6aeab74f356f303187a29241e1a43a5f93de30bf8ccfc131d37d"
     },
     {
       "relative_path": "logs/paper_launch_v2/deterministic_candidate_assessments.csv",
@@ -62,18 +62,18 @@
     },
     {
       "relative_path": "logs/paper_launch_v2/last_cycle.json",
-      "size_bytes": 34556,
-      "sha256": "d03e3a3584fb74505044e33890a5e890570e69a5206a3279e7ec5b6f27b7bbee"
+      "size_bytes": 38923,
+      "sha256": "79ab321c0c431240a64c3c7d9bb85e099e31d6ff990bd61982e87a04706d90ad"
     },
     {
       "relative_path": "logs/paper_launch_v2/orchestrator_state.json",
       "size_bytes": 300,
-      "sha256": "86ccdb6898102d2df837f6b1dd75b71024e691819a80cc76f9c5b4635030efe3"
+      "sha256": "8caf7652fd63f2563060642723d6e2d8028d464a038773d500d2fe59ed772b5b"
     },
     {
       "relative_path": "logs/paper_launch_v2/paper_cycle.log",
-      "size_bytes": 1815411,
-      "sha256": "f6376089050f16f7deeda83c54c720ae03d3bf1c13f4ee912fd450b797facf81"
+      "size_bytes": 1977823,
+      "sha256": "5baac7ace24a2e36bf80119cb2130dcbbf4b1b8a746e88e8c5b2a72f6578360c"
     },
     {
       "relative_path": "logs/paper_launch_v2/paper_cycle.log.1",
@@ -103,7 +103,7 @@
     {
       "relative_path": "logs/paper_launch_v2/paper_launch_readiness.json",
       "size_bytes": 2913,
-      "sha256": "aa7a009af95a97182bbb2ac1d44ece8a6c763a7609965efd8fcd8e80d689f0e9"
+      "sha256": "7ccfb0154a2749789e28f5a59621288ce5f832e519726f21c3809e8c85bf89fa"
     },
     {
       "relative_path": "logs/paper_launch_v2/paper_launch_readiness.md",
@@ -133,7 +133,7 @@
     {
       "relative_path": "logs/paper_performance/paper_performance_dashboard.md",
       "size_bytes": 808,
-      "sha256": "febeb9ffa31155b33877b1308fbacfbcccc4923237f7bc32719ff1dbbfa01269"
+      "sha256": "f78956bb4170d54198d42c534241242bf5f5f8b263ee703fbf2d41a62113469a"
     },
     {
       "relative_path": "logs/paper_performance/paper_performance_ledger.csv",
@@ -143,7 +143,7 @@
     {
       "relative_path": "logs/paper_performance/paper_performance_summary.json",
       "size_bytes": 596,
-      "sha256": "2b6abde414525ed78e85050f3141067b15994328476617c9941cfd356617ee08"
+      "sha256": "283e2e5728962de009d338f5ded56e6d5de1437f9a11ceb7e895b44231dbc03a"
     },
     {
       "relative_path": "logs/paper_trading/paper_evaluation_report_20260705_162530.md",
@@ -5892,6 +5892,16 @@
     },
     {
       "relative_path": "logs/paper_trading/paper_evaluation_report_20261228_060330.md",
+      "size_bytes": 51,
+      "sha256": "eab6b8ff4dbd52f1fa6e53acc2e006d6a2dab18e9250ed9f63e206b2e461cf97"
+    },
+    {
+      "relative_path": "logs/paper_trading/paper_evaluation_report_20261228_185541.md",
+      "size_bytes": 51,
+      "sha256": "eab6b8ff4dbd52f1fa6e53acc2e006d6a2dab18e9250ed9f63e206b2e461cf97"
+    },
+    {
+      "relative_path": "logs/paper_trading/paper_evaluation_report_20261228_185613.md",
       "size_bytes": 51,
       "sha256": "eab6b8ff4dbd52f1fa6e53acc2e006d6a2dab18e9250ed9f63e206b2e461cf97"
     }
